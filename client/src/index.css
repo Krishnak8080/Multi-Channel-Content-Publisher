@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-telegram: #229ED9;
+  --color-brand-whatsapp: #25D366;
+  --color-brand-web: #6366f1;
+  --color-brand-dark-sidebar: #0f172a;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Custom Quill styling tweaks for Compose Panel */
+.ql-editor {
+  min-height: 250px;
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.ql-toolbar.ql-snow {
+  border-top-left-radius: 0.375rem;
+  border-top-right-radius: 0.375rem;
+  border-color: #e2e8f0 !important;
+}
+
+.ql-container.ql-snow {
+  border-bottom-left-radius: 0.375rem;
+  border-bottom-right-radius: 0.375rem;
+  border-color: #e2e8f0 !important;
+  font-size: 1rem;
+}
